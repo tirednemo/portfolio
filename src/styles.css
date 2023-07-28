@@ -7,9 +7,9 @@
     --normal-font: 400;
     --bold-font: 700;
     --bolder-font: 900;
-    --bg-color: #fcfcfc;
-    --primary-color: #4756df;
-    --secondary-color: #ff7235;
+    --bg-color: #000000;
+    --primary-color: #00e3ef;
+    --secondary-color: #d500fb;
     --primary-shadow: #8b8eaf;
     --secondary-shadow: #a17a69;
     --bottom-margin: 0.5rem;
@@ -29,6 +29,8 @@ html {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    color: #FFFFFF;
+    background-color: var(--bg-color);
 }
 
 ul {
