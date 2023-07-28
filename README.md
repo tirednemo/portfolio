@@ -24,13 +24,11 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 
 ## Deploy to GitHub Pages
 
-Create and check out a git branch named gh-pages. `git checkout -b gh-pages` 
-
 Run `ng build --output-path docs --base-href /portfolio/` to build the project.
 When the build is complete, the build artifacts will be stored in the `docs/` directory.
 Make a copy of `docs/index.html` and name it `docs/404.html`, commit your changes and push.
 
-On the GitHub project page, go to Settings and select the Pages option from the left sidebar to configure the site to publish from the docs folder of gh-pages branch. Click on the GitHub Pages link at the top of the GitHub Pages section to see your deployed application. The format of the link is [https://tirednemo.github.io/portfolio](https://tirednemo.github.io/portfolio).
+On the GitHub project page, go to Settings and select the Pages option from the left sidebar to configure the site to publish from the docs folder. Click on the GitHub Pages link at the top of the GitHub Pages section to see your deployed application. The format of the link is [https://tirednemo.github.io/portfolio](https://tirednemo.github.io/portfolio).
 
 ## Further help
 
