@@ -1,20 +1,28 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
 @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,900;1,700&display=swap");
 
 /* Variables */
 :root {
-    --font-family: "Roboto", sans-serif;
+    --font-family: "Play", sans-serif;
     --normal-font: 400;
     --bold-font: 700;
     --bolder-font: 900;
-    --bg-color: #000000;
-    --primary-color: #00e3ef;
-    --secondary-color: #d500fb;
-    --primary-shadow: #8b8eaf;
-    --secondary-shadow: #115154;
+    /* Cyberpunk 2077*/
+    --bg-color: #00060e;
+    --primary-color: #54c1e6;
+    --secondary-color: #fee801;
+    --primary-shadow: #39c4b6;
+    --secondary-shadow: #9a9f17;
+    /* Cyberpunk Retrowave*/
+    /* --bg-color: #01012b;
+    --primary-color: #05d9e8;
+    --secondary-color: #ff2a6d;
+    --primary-shadow: #d1f7ff;
+    --secondary-shadow: #005678; */
     --bottom-margin: 0.5rem;
     --bottom-margin-2: 1rem;
-    --line-height: 1.7rem;
+    --line-height: 1.5rem;
     --transition: 0.3s;
 }
 
@@ -29,7 +37,7 @@ html {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    color: #FFFFFF;
+    color: #ffffff;
     background-color: var(--bg-color);
 }
 
@@ -48,4 +56,18 @@ a:hover {
 
 body {
     font-family: var(--font-family);
+}
+
+
+::-webkit-scrollbar {
+    width: 5px;
+    background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--primary-color);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--secondary-color);
 }

@@ -13,14 +13,17 @@ import { HomeComponent } from './home/home.component';
 export class AppComponent {
   title = 'portfolio';
 
+  isMenuOpen: boolean = false;
+
   openMenu() {
-    // ul.classList.toggle("show");
+    this.isMenuOpen = !this.isMenuOpen;
   }
 
-  // const navLink = document.querySelectorAll(".nav-link");
-  // navLink.forEach((link) =>
-  //   link.addEventListener("click", () => {
-  //     ul.classList.remove("show");
-  //   })
-  // );
+  scrollUp() {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: 'smooth',
+    });
+  }
 }
