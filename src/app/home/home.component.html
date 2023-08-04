@@ -5,8 +5,7 @@
         <p class="bio-text">
             Hey, you found me! I'm Tasnim, the developer behind this quirky corner of the internet. When I'm not
             slinging code, I'm probably lost in a maze of 404 pages. But fear not, I can navigate through bugs and
-            errors
-            like a pro. Let's team up and bring some digital magic to life – no neon sign required!
+            errors like a pro.
         </p>
     </div>
 </section>
@@ -14,18 +13,13 @@
 <section class="more-about">
     <h2>More About Me</h2>
     <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis
-        nesciunt excepturi quos obcaecati incidunt voluptatem ipsam sunt ipsum,
-        autem deleniti cupiditate molestias quis unde quae totam porro dicta
-        iure animi inventore, veniam hic! Omnis nulla, delectus a voluptatibus
+        I am a senior year CS undergrad passionate with development, anime, webtoon, ukulele, gaming.
     </p>
     <p>
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consequuntur
-        nostrum dolor minus, libero delectus praesentium perferendis
+        Lemme think
     </p>
     <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero,
-        consequuntur labore? Ea totam voluptas amet!
+        Will write more after Im done with procrastinating
     </p>
 </section>
 
@@ -33,19 +27,28 @@
     <h2 class="skill-header">My Top Skills</h2>
 
     <div class="skills-wrapper">
-        <div class="first-set animate__animated animate__pulse">
-            <img src="https://img.icons8.com/neon/96/api.png" alt="" loading="lazy" class="icon icon-card" />
-            <img src="https://img.icons8.com/neon/96/api.png" alt="" loading="lazy" class="icon icon-card" />
-            <img src="https://img.icons8.com/neon/96/api.png" alt="" loading="lazy" class="icon icon-card" />
+        <div class="first-set">
+            <img src="https://img.icons8.com/neon/96/web-design.png" alt="web-design" loading="lazy"
+                class="icon icon-card" (click)="openSkillPopup('Web Development')" />
+            <img src="https://img.icons8.com/neon/96/android.png" alt="android" loading="lazy" class="icon icon-card"
+                (click)="openSkillPopup('App Development')" />
+            <img src="https://img.icons8.com/neon/96/monitor.png" alt="monitor" loading="lazy" class="icon icon-card"
+                (click)="openSkillPopup('Desktop Development')" />
         </div>
 
-        <div class="second-set animate__animated animate__pulse">
-            <img src="https://img.icons8.com/neon/96/api.png" alt="" loading="lazy" class="icon icon-card" />
-            <img src="https://img.icons8.com/neon/96/api.png" alt="" loading="lazy" class="icon icon-card" />
-            <img src="https://img.icons8.com/neon/96/api.png" alt="" loading="lazy" class="icon icon-card" />
+        <div class="second-set">
+            <img src="https://img.icons8.com/neon/96/server.png" alt="server" loading="lazy" class="icon icon-card"
+                (click)="openSkillPopup('DevOps')" />
+            <img src="https://img.icons8.com/neon/96/bot.png" alt="bot" loading="lazy" class="icon icon-card"
+                (click)="openSkillPopup('Data Science')" />
+            <!-- <img src="https://img.icons8.com/neon/96/controller.png" alt="controller" loading="lazy" class="icon icon-card" (click)="openSkillPopup('Game Development')" /> -->
+            <img src="https://img.icons8.com/neon/96/design.png" alt="design" loading="lazy" class="icon icon-card"
+                (click)="openSkillPopup('Graphics')" />
         </div>
     </div>
+    <app-skill [skillCategory]="selectedSkill" #skillPopup></app-skill>
 </section>
+
 
 <section class="projects" id="projects">
     <h2 class="projects-title">Some of my Recent Projects</h2>
@@ -64,37 +67,19 @@
 <section class="contact" id="contact">
     <h2>Get In Touch With Me</h2>
     <div class="contact-form-container">
-        <div class="contact-form">
-            <form [formGroup]="applyForm" (submit)="submitApplication()">
-                <div class="form-control">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="sender-name" placeholder="Enter Your Name" class="input-field"
-                        required formControlName="name"/>
-                </div>
-                <div class="form-control">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="sender-email" placeholder="Enter Your Email"
-                        class="input-field" required formControlName="email"/>
-                </div>
-                <div class="form-control">
-                    <label for="message">Message</label>
-                    <textarea id="message" cols="60" rows="10" placeholder="Enter Your Message" name="message"
-                        class="input-field" required formControlName="message"></textarea>
-                </div>
-                <input type="submit" value="Submit" id="submit-btn" class="submit-btn" />
-            </form>
+        <div>
+            <img src="https://www.lanceholtschool.wa.edu.au/wp-content/uploads/2018/05/generic-33-570-570x321.jpg" />
+            <p>If you happen to see me in streets</p>
+        </div>
+        <div class="socials">
+            <a href="#" target="_blank"><img src="https://img.icons8.com/neon/96/gmail-new.png" alt="Gmail"
+                    loading="lazy" class="socicon" />Email me!</a>
+            <a href="#" target="_blank"><img src="https://img.icons8.com/neon/96/linkedin.png" alt="Linkedin"
+                    loading="lazy" class="socicon" />LinkedIn</a>
+            <a href="#" target="_blank"><img src="https://img.icons8.com/neon/64/facebook.png" alt="Github"
+                    loading="lazy" class="socicon" />Facebook</a>
+            <a href="#" target="_blank"><img src="https://img.icons8.com/nolan/64/github.png" alt="Github"
+                    loading="lazy" class="socicon" />Github</a>
         </div>
     </div>
 </section>
-
-<div class="socials">
-    <a href="#" target="_blank"><img src="https://img.icons8.com/neon/96/gmail-new.png" alt="Gmail" loading="lazy"
-            class="socicon" /></a>
-    <a href="#" target="_blank"><img src="https://img.icons8.com/neon/96/linkedin.png" alt="Linkedin" loading="lazy"
-            class="socicon" /></a>
-    <a href="#" target="_blank"><img src="https://img.icons8.com/nolan/64/github.png" alt="Github" loading="lazy"
-            class="socicon" /></a>
-</div>
-
-<i class="scroll-up" id="scroll-up"><img src="https://img.icons8.com/neon/96/double-up.png" alt="up"
-        class="socicon up-arrow" alt="scroll-up" (click)="scrollUp()" /></i>

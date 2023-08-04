@@ -6,7 +6,7 @@ const routeConfig: Routes = [
     {
       path: '',
       component: HomeComponent,
-      title: 'Me page'
+      title: 'Home'
     },
     {
       path: 'details/:id',
