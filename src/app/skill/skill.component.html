@@ -1,0 +1,12 @@
+<div class="popup-card" *ngIf="showSkillPopup">
+    <span class="close-btn" (click)="closePopup()">&times;</span>
+
+    <h2 class="skill-header">{{ skillCategory }}</h2>
+
+    <div *ngFor="let i of stackList">
+        <div>
+            <img width="48" height="48" src={{i.logoUrl}} alt="web-design" loading="lazy" />
+                <p>{{ i.name }}</p>
+        </div>
+    </div>
+</div>
