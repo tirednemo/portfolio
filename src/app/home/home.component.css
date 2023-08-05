@@ -1,149 +1,114 @@
-/* HERO */
-
 .hero {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 2.5rem;
-    max-width: 68.75rem;
-    margin: auto;
 }
 
-.hero img {
+.hero-gif {
     height: 30rem;
 }
 
 .bio {
     width: 25rem;
     padding: 0.625rem;
-    border-radius: 6px;
+    border-radius: 5px;
     box-shadow: 0px 2px 15px 2px var(--primary-shadow);
 }
 
-.bio h1 {
-    margin-bottom: var(--bottom-margin);
-}
-
-.bio p {
+.bio-text {
     line-height: var(--line-height);
     padding: 0.3rem 0;
 }
 
-/* ABOUT */
-
-.more-about {
-    background-color: var(--bg-color);
-    padding: 1rem 6rem;
+section {
+    scroll-margin-top: 100px;
 }
 
-.more-about h2 {
-    margin-bottom: var(--bottom-margin);
+.section-header {
     text-align: center;
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+}
+
+
+.more-about {
+    padding: 0rem 6rem;
 }
 
 .more-about p {
     line-height: var(--line-height);
-    padding: 0.4rem;
+    padding: 0.2rem;
 }
 
-/* SKILLS */
 
 .skills {
-    max-width: 68.75rem;
-    margin: auto;
     text-align: center;
-    margin-top: 2.5rem;
 }
 
-.skill-header {
-    margin-bottom: 1rem;
-}
-
-.skills-wrapper img {
+.skills-container img {
+    width: 12%;
+    height: 12%;
+    border-radius: 5px;
+    box-shadow: 0 0px 10px var(--primary-shadow);
     padding: 1.25rem;
+    margin: 10px 15px;
 }
 
-.icon {
-    width: 11.875rem;
-    height: 11.25rem;
+.skills-container img:hover {
+    animation: pulse;
+    animation-duration: 0.5s;
 }
 
-.icon-card {
-    border-radius: 11px;
-    box-shadow: 0 3px 10px var(--primary-shadow);
-    padding: 20px;
-    margin: 10px;
-}
-.icon-card:hover {
-    animation: pulse; 
-    animation-duration: 1s; 
-}
-
-/* PROJECTS */
-
-.projects {
-    padding: 32px 0;
-    margin-top: 2rem;
-}
-
-.projects-title {
-    text-align: center;
-    margin-bottom: 1rem;
-}
 
 .projects-container {
     display: flex;
-    align-items: center;
     justify-content: center;
 }
 
-.jelly{
-    height: 48px;
+.project-nav {
     border: 0;
 }
 
-.jelly:hover{
-    animation: jello; 
-    animation-duration: 1s; 
+.project-nav:hover {
+    animation: jello;
+    animation-duration: 1s;
 }
 
-/* CONTACT */
 
 .contact {
-    margin-top: 2rem;
+    padding: 0rem 10rem;
+    margin-bottom: 3rem;
 }
 
-.contact h2 {
-    text-align: center;
-    margin-bottom: var(--bottom-margin-2);
-}
-
-.contact-form-container {
+.contact-container {
     display: flex;
-    flex-direction: row;
-    margin: 0 auto;
-    padding: 0.938rem;
+    gap: 3rem;
 }
 
+.contact-pic img {
+    height: 15rem;
+}
 
-/* SOCIAL */
+.contact-pic p {
+    margin: 0.5rem 1rem;
+}
 
 .socials {
     display: flex;
     flex-direction: column;
-    right: 10%;
-    bottom: 50%;
+}
+
+.socials a {
+    display: flex;
+    align-items: center;
+    margin: 0.5rem 0;
 }
 
 .socicon {
-    width: 2rem;
-    height: 2rem;
+    height: 2.5rem;
+    margin-right: 0.5rem;
 }
-
-.socicon:hover {
-    box-shadow: 0 0 5px var(--primary-shadow);
-  }
-
 
 
 
@@ -151,48 +116,46 @@
 
     /*changes reflects on screen with a width of 720px and below*/
     .hero {
-        margin-top: -4rem;
         flex-direction: column;
-        gap: 0;
     }
 
-    .hero img {
-        height: 37.5rem;
-        width: 30rem;
+    .hero-gif {
+        margin: 0rem 10rem 0rem 10rem;
+        /* t r b l */
+        height: 25rem;
     }
 
-    .bio {
-        margin-top: -7rem;
-        width: 20.5rem;
-    }
 
     .more-about {
-        margin-top: 2rem;
-        padding: 1rem 3.5rem;
+        padding: 0rem 3.5rem;
     }
 
-    .more-about h2 {
-        text-align: center;
-    }
 
-    .more-about p {
-        text-align: justify;
-    }
-
-    .icon {
+    .skills-container img {
         width: 5.875rem;
         height: 5.25rem;
     }
 
+
     .projects-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .contact {
+        padding: 0rem 2rem;
+    }
+
+    .contact-container {
         flex-direction: column;
     }
 
-    .project-container {
-        width: 20.875rem;
+    .contact-pic {
+        display: flex;
     }
 
-    .contact-form-container {
-        max-width: 23.75rem;
+    .contact-pic img {
+        height: 10rem;
     }
 }

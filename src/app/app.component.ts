@@ -16,7 +16,7 @@ export class AppComponent {
 
   isMenuOpen: boolean = false;
 
-  openMenu() {
+  toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;
   }
 

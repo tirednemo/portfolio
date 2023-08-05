@@ -30,10 +30,7 @@ export class HomeComponent {
   }
 
   onNextClick() {
-    this.currentIndex = Math.min(
-      this.currentIndex + 1,
-      this.projectList.length - this.cardsToShow
-    );
+    this.currentIndex = Math.min(this.currentIndex + 1, this.projectList.length - this.cardsToShow);
   }
 
 
@@ -41,7 +38,7 @@ export class HomeComponent {
   @ViewChild('skillPopup', { static: false }) skillPopup!: SkillComponent;
 
   openSkillPopup(skill: string) {
-    this.selectedSkill = skill;
+    this.skillPopup.skillCategory = skill;
     this.skillPopup.showPopup();
   }
 
