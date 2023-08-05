@@ -12,6 +12,7 @@ import { ProjectService } from '../project.service';
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css'],
 })
+
 export class HomeComponent {
   projectList: Project[] = [];
   projectService: ProjectService = inject(ProjectService);

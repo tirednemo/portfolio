@@ -18,8 +18,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/BongoFoodies',
 
       startDate: new Date('2023-08-01'),
@@ -28,16 +27,14 @@ export class ProjectService {
     {
       id: 1,
       name: 'YumCast',
-      stack:
-        'Sitemesh/Thymeleaf/JSP/React, Bootstrap5, jQuery/AJAX, Spring Boot, Spring Data, Spring Security, MySQL, JPA/Hibernate, JSTL, JSR 303, Gradle/Maven',
+      stack: 'Sitemesh/Thymeleaf/JSP/React, Bootstrap5, jQuery/AJAX, Spring Boot, Spring Data, Spring Security, MySQL, JPA/Hibernate, JSTL, JSR 303, Gradle/Maven',
       description: 'A recipe management app',
       feature: ['Good', 'Very good'],
 
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/YumCast',
 
       startDate: new Date('2023-08-01'),
@@ -53,8 +50,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/Not-So-Classroom',
 
       startDate: new Date('2023-08-01'),
@@ -70,8 +66,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/SimCity-LiveIt',
 
       startDate: new Date('2023-08-01'),
@@ -87,8 +82,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/UwUfi-Player',
 
       startDate: new Date('2023-08-01'),
@@ -104,8 +98,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/Bookworm-Bear',
 
       startDate: new Date('2023-08-01'),
@@ -121,8 +114,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/Cadence',
 
       startDate: new Date('2023-08-01'),
@@ -138,8 +130,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/Build-Budget',
 
       startDate: new Date('2023-08-01'),
@@ -155,8 +146,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/BongoFoodies',
 
       startDate: new Date('2023-08-01'),
@@ -172,8 +162,7 @@ export class ProjectService {
       image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
 
-      figma:
-        'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
+      figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/Dhoka',
 
       startDate: new Date('2023-08-01'),

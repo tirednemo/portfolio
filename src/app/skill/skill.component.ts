@@ -1,20 +1,22 @@
-import { Component, inject, Input,  OnChanges, SimpleChanges} from '@angular/core';
+import { Component, inject, Input, OnChanges, SimpleChanges } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Stack } from '../stack';
 import { StackService } from '../stack.service';
+
 @Component({
   selector: 'app-skill',
   standalone: true,
   imports: [CommonModule],
   templateUrl: './skill.component.html',
-  styleUrls: ['./skill.component.css']
+  styleUrls: ['./skill.component.css'],
 })
+
 export class SkillComponent implements OnChanges {
   @Input() skillCategory: string = '';
   showSkillPopup: boolean = false;
+  
   stackList: Stack[] = [];
-
-  constructor(private stackService: StackService) {}
+  stackService: StackService = inject(StackService);
 
   ngOnChanges(changes: SimpleChanges) {
     if (changes['skillCategory'] && this.skillCategory) {
@@ -31,7 +33,7 @@ export class SkillComponent implements OnChanges {
     this.showSkillPopup = true;
   }
 
-  closePopup() {    
+  closePopup() {
     this.stackList = [];
     this.showSkillPopup = false;
   }
