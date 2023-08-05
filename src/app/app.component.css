@@ -103,8 +103,8 @@ footer {
     nav ul {
         position: fixed;
         top: 11%;
-        left: 11%;
-        width: 70%;
+        left: 10%;
+        width: 80%;
         border: 1px solid var(--secondary-color);
         box-shadow: 0px 2px 10px 2px var(--secondary-shadow);
         flex-direction: column;
