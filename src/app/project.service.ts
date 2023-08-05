@@ -106,7 +106,7 @@ export class ProjectService {
     },
     {
       id: 6,
-      name: 'Cadnece',
+      name: 'Cadence',
       stack: 'Android Studio, Java, FlaskAPI, MLP/CNN/LSTM/CNN-LSTM',
       description: 'A recipe management app',
       feature: ['Good', 'Very good'],

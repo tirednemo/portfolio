@@ -9,7 +9,7 @@
         <div class="skill-set-wrapper">
             <div class="skill-set" *ngFor="let i of stackList">
                 <div>
-                    <img width="48" height="48" src={{i.logoUrl}} alt="web-design" loading="lazy" />
+                    <img width="48" height="48" [src]='i.logoUrl' alt="web-design" loading="lazy" />
                     <p>{{ i.name }}</p>
                 </div>
             </div>
