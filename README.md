@@ -14,11 +14,11 @@ Run `ng generate service service-name --skip-tests` to generate a new service.
 
 ## Build
 
-Run `npm build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Run `npm run build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
 ## Running unit tests
 
-Run `npm test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Run `npm run test` to execute the unit tests via [Karma](https://karma-runner.github.io).
 
 ## Running end-to-end tests
 
@@ -26,7 +26,7 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 
 ## Deploy to GitHub Pages
 
-Run `npm build deploy` to build the project.
+Run `npm run deploy` to build the project.
 When the build is complete, the build artifacts will be stored in the `docs/` directory.
 Make a copy of `docs/index.html` and name it `docs/404.html`, commit your changes and push.
 
