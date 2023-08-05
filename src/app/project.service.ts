@@ -15,7 +15,7 @@ export class ProjectService {
       description: 'A recipe management app',
       feature: ['Good', 'Very good'],
 
-      image: ['https://img.icons8.com/neon/96/time.png'],
+      image: ['https://img.icons8.com/neon/96/web-design.png'],
       demo: 'https://drive.google.com/file/d/1KCgGu4wGW5FWlz2KlVqjBaCM26NVZg9t/preview',
 
       figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
