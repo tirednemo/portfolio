@@ -4,11 +4,13 @@ This project was generated with [Angular CLI](https://github.com/angular/angular
 
 ## Development server
 
-Run `npm start` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Run `npm start` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files. `ng serve --host 0.0.0.0`
 
 ## Code scaffolding
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Run `ng generate component component-name --standalone --inline-template --skip-tests` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.\
+Run `ng generate interface interface-name` to generate a new interface.\
+Run `ng generate service service-name --skip-tests` to generate a new service.  
 
 ## Build
 

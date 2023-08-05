@@ -15,8 +15,8 @@ export class ProjectService {
       description: 'A recipe management app',
       feature: ['Good', 'Very good'],
 
-      image: ['https://img.icons8.com/neon/96/web-design.png'],
-      demo: 'https://drive.google.com/file/d/1-vwTsQY1UzHb4N-2Wjm7T5Ul7Hs3778x/view?usp=drive_link',
+      image: ['https://img.icons8.com/neon/96/time.png'],
+      demo: 'https://drive.google.com/file/d/1KCgGu4wGW5FWlz2KlVqjBaCM26NVZg9t/preview',
 
       figma: 'https://www.figma.com/proto/4oDwPLZQw1JJ6Ymp8N8iW2/Not-So-Classroom',
       github: 'https://github.com/tirednemo/BongoFoodies',

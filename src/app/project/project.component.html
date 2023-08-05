@@ -1,0 +1,9 @@
+<div class="project-container project-card">
+    <img [src]="project.image" alt="expense-tracker" loading="lazy" class="project-pic" />
+    <h3 class="project-title">{{ project.name }}</h3>
+    <p class="project-details">
+        {{ project.stack }}
+    </p>
+    <router-outlet></router-outlet>
+    <a [routerLink]="['/details', project.id]" class="project-link">Check it Out</a>
+</div>

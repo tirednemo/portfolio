@@ -7,21 +7,7 @@ import { Project } from '../project';
   selector: 'app-project',
   standalone: true,
   imports: [CommonModule, RouterLink, RouterOutlet],
-  template: `
-    <div class="project-container project-card">
-      <img
-        [src]="project.image"
-        alt="expense-tracker"
-        loading="lazy"
-        class="project-pic"
-      />
-      <h3 class="project-title">{{ project.name }}</h3>
-      <p class="project-details">
-        {{ project.stack }}
-      </p>
-      <a [routerLink]="['/details', project.id]" class="project-link">Check it Out</a>
-    </div>
-  `,
+  templateUrl: './project.component.html',
   styleUrls: ['./project.component.css'],
 })
 export class ProjectComponent {
