@@ -1,6 +1,5 @@
 <article>
-    <iframe class="project-video" src="https://drive.google.com/file/d/1KCgGu4wGW5FWlz2KlVqjBaCM26NVZg9t/preview" allow="autoplay"></iframe>
-    <!-- <iframe class="project-video" [src]="project?.demo" allow="autoplay"></iframe> -->
+    <iframe class="project-video" [src]="demoUrl" allow="autoplay" allowfullscreen></iframe>
 
     <h1 class="project-heading">{{ project?.name }}</h1>
     <small>{{ project?.startDate | date:'shortDate' }} -- {{ project?.endDate | date:'shortDate' }}</small>
