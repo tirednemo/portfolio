@@ -1,6 +1,7 @@
 import { Component, inject, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { SkillComponent } from '../skill/skill.component';
+import { TimelineComponent } from './timeline.component';
 import { ProjectComponent } from '../project/project.component';
 import { Project } from '../project';
 import { ProjectService } from '../project.service';
@@ -8,7 +9,7 @@ import { ProjectService } from '../project.service';
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [CommonModule, SkillComponent, ProjectComponent],
+  imports: [CommonModule, SkillComponent, ProjectComponent, TimelineComponent],
   templateUrl: './home.component.html',
   styleUrls: ['./home.component.css'],
 })
@@ -45,4 +46,6 @@ export class HomeComponent {
   onClosePopup() {
     this.skillPopup.closePopup();
   }
+
+  
 }

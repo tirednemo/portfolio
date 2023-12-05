@@ -25,13 +25,8 @@ export class StackService {
       category: 'Web Development',
     },
     {
-      name: 'Tailwind',
+      name: 'Tailwind CSS',
       logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg",
-      category: 'Web Development',
-    },
-    {
-      name: 'Angular',
-      logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" ,
       category: 'Web Development',
     },
     {
@@ -42,6 +37,11 @@ export class StackService {
     {
       name: 'React',
       logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" ,
+      category: 'Web Development',
+    },
+    {
+      name: 'Angular',
+      logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" ,
       category: 'Web Development',
     },
     {
@@ -60,13 +60,13 @@ export class StackService {
       category: 'Web Development',
     },
     {
-      name: 'Spring Boot',
-      logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg",
+      name: 'Django',
+      logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" ,
       category: 'Web Development',
     },
     {
-      name: 'Django',
-      logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" ,
+      name: 'Spring Boot',
+      logoUrl: "https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg",
       category: 'Web Development',
     },
     {
