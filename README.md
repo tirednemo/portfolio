@@ -1,37 +1,42 @@
-# Portfolio
+# sv
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.6.
+Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
-## Development server
+## Creating a project
 
-Run `npm start` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files. `ng serve --host 0.0.0.0`
+If you're seeing this, you've probably already done this step. Congrats!
 
-## Code scaffolding
+```sh
+# create a new project
+npx sv create my-app
+```
 
-Run `ng generate component component-name --standalone --inline-template --skip-tests` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.\
-Run `ng generate interface interface-name` to generate a new interface.\
-Run `ng generate service service-name --skip-tests` to generate a new service.  
+To recreate this project with the same configuration:
 
-## Build
+```sh
+# recreate this project
+pnpm dlx sv@0.13.0 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:none" sveltekit-adapter="adapter:static" --install pnpm banana-os
+```
 
-Run `npm run build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Developing
 
-## Running unit tests
+Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
 
-Run `npm run test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```sh
+npm run dev
 
-## Running end-to-end tests
+# or start the server and open the app in a new browser tab
+npm run dev -- --open
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## Building
 
-## Deploy to GitHub Pages
+To create a production version of your app:
 
-Run `npm run deploy` to build the project.
-When the build is complete, the build artifacts will be stored in the `docs/` directory.
-Make a copy of `docs/index.html` and name it `docs/404.html`, commit your changes and push.
+```sh
+npm run build
+```
 
-On the GitHub project page, go to Settings and select the Pages option from the left sidebar to configure the site to publish from the docs folder. Click on the GitHub Pages link at the top of the GitHub Pages section to see your deployed application. The format of the link is [https://tirednemo.github.io/portfolio](https://tirednemo.github.io/portfolio).
+You can preview the production build with `npm run preview`.
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
